@@ -2,7 +2,8 @@
 
 Seven real-world business questions, answered with MySQL and summarised in a Power BI dashboard.
 
-![Dashboard](dashboard.png)
+![Dashboard](dashboard<img width="1085" height="800" alt="dashboard" src="https://github.com/user-attachments/assets/3ffb6daa-2d35-47fd-beb7-b0fa68b39d48" />
+.png)
 
 ## About
 
