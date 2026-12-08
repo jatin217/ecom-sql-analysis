@@ -5,6 +5,16 @@ Seven real-world business questions, answered with MySQL and summarised in a Pow
 ![Dashboard](dashboard<img width="1085" height="800" alt="dashboard" src="https://github.com/user-attachments/assets/3ffb6daa-2d35-47fd-beb7-b0fa68b39d48" />
 .png)
 
+## Dashboard Pages
+
+### Page 2
+![Dashboard Page 2](dashboard_page_2.png)
+
+### Page 3
+![Dashboard Page 3](dashboard_page_3.png)
+
+### Page 4
+![Dashboard Page 4](dashboard_page_4.png)
 ## About
 
 I wrote the questions a business team would actually ask, then answered each one with SQL on a multi-table e-commerce dataset, and built a dashboard from the same data.
