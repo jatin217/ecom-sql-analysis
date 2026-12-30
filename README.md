@@ -8,13 +8,13 @@ Seven real-world business questions, answered with MySQL and summarised in a Pow
 ## Dashboard Pages
 
 ### Page 2
-(dashboard_page_2.png)
+![power bi page 2](dashboard_page_2.png)
 
 ### Page 3
-(dashboard_page_3.png)
+![power bi page 3](dashboard_page_3.png)
 
 ### Page 4
-(dashboard_page_4.png)
+![power bi page 4](dashboard_page_4.png)
 ## About
 
 I wrote the questions a business team would actually ask, then answered each one with SQL on a multi-table e-commerce dataset, and built a dashboard from the same data.
