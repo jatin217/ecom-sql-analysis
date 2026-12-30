@@ -1,4 +1,4 @@
-# E-Commerce Business Analysis: SQL + Power BI
+# E-Commerce Business Analysis: Excel + SQL + Power BI
 
 Seven real-world business questions, answered with MySQL and summarised in a Power BI dashboard.
 
