@@ -8,13 +8,13 @@ Seven real-world business questions, answered with MySQL and summarised in a Pow
 ## Dashboard Pages
 
 ### Page 2
-![Dashboard Page 2](dashboard_page_2.png)
+(dashboard_page_2.png)
 
 ### Page 3
-![Dashboard Page 3](dashboard_page_3.png)
+(dashboard_page_3.png)
 
 ### Page 4
-![Dashboard Page 4](dashboard_page_4.png)
+(dashboard_page_4.png)
 ## About
 
 I wrote the questions a business team would actually ask, then answered each one with SQL on a multi-table e-commerce dataset, and built a dashboard from the same data.
@@ -67,7 +67,8 @@ Built in Power BI on the same data:
 - Orders by status: delivered, shipped, returned (donut chart)
 - Orders per month (line chart)
 
-## Tools
+## Methodology & Tools
+"I used AI as a study for this project. Whenever I got stuck on a tricky SQL function or needed help brainstorming how to structure my analysis, I used it to explain concepts or debug errors. It really helped me understand the logic better, while the actual coding and final dashboard were put together by me.
 
 MySQL · Power BI (DAX)
 
