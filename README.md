@@ -68,7 +68,7 @@ Built in Power BI on the same data:
 - Orders per month (line chart)
 
 ## Methodology & Tools
-"I used AI as a study for this project. Whenever I got stuck on a tricky SQL function or needed help brainstorming how to structure my analysis, I used it to explain concepts or debug errors. It really helped me understand the logic better, while the actual coding and final dashboard were put together by me.
+I used AI as a study for this project. Whenever I got stuck on a tricky SQL function or needed help brainstorming how to structure my analysis, I used it to explain concepts or debug errors. It really helped me understand the logic better, while the actual coding and final dashboard were put together by me.
 
 MySQL · Power BI (DAX)
 
